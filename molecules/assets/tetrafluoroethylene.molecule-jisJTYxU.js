@@ -1,0 +1,1 @@
+export{t as default}from"./tetrafluoroethylene.molecule-hiyqXp77.js";

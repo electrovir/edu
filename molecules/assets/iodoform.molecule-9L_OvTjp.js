@@ -1,0 +1,1 @@
+export{t as default}from"./iodoform.molecule-CyveXh_5.js";

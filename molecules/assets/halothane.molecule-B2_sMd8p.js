@@ -1,0 +1,1 @@
+export{t as default}from"./halothane.molecule-B5vnwaLb.js";

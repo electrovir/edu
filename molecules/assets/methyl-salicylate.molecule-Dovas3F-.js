@@ -1,0 +1,1 @@
+export{t as default}from"./methyl-salicylate.molecule-cStyWSKM.js";

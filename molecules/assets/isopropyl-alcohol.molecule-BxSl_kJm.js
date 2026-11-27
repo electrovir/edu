@@ -1,0 +1,1 @@
+export{t as default}from"./isopropyl-alcohol.molecule-CCI9y0A-.js";

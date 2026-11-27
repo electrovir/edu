@@ -1,0 +1,1 @@
+export{t as default}from"./aspirin.molecule-BcIs7mZu.js";

@@ -1,0 +1,1 @@
+export{t as default}from"./glycine.molecule-BsM8evCL.js";

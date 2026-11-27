@@ -1,0 +1,1 @@
+export{t as default}from"./xenon-tetrafluoride.molecule-Bqr6uRwJ.js";

@@ -1,0 +1,1 @@
+export{t as default}from"./phosgene.molecule-Bl-jpLhO.js";

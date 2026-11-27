@@ -1,0 +1,1 @@
+export{t as default}from"./adenosine-triphosphate.molecule-D2uECk6D.js";

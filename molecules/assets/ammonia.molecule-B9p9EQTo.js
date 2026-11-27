@@ -1,0 +1,1 @@
+export{t as default}from"./ammonia.molecule-Cae2A2MU.js";

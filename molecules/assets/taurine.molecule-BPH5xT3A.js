@@ -1,0 +1,1 @@
+export{t as default}from"./taurine.molecule-B82_eby5.js";

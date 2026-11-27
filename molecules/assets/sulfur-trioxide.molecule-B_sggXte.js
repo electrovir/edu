@@ -1,0 +1,1 @@
+export{t as default}from"./sulfur-trioxide.molecule-CH8b0a8P.js";

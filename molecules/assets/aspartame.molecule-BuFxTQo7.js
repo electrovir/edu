@@ -1,0 +1,1 @@
+export{t as default}from"./aspartame.molecule-DqDL3G0O.js";

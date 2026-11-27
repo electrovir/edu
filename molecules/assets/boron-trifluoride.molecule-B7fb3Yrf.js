@@ -1,0 +1,1 @@
+export{t as default}from"./boron-trifluoride.molecule-2sZmkYsr.js";

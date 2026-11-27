@@ -1,0 +1,1 @@
+export{t as default}from"./creatine.molecule-DijZlv40.js";

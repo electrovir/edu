@@ -1,0 +1,1 @@
+export{t as default}from"./acetic-acid.molecule-lqi9ZBgq.js";

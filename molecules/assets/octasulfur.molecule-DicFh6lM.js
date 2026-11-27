@@ -1,0 +1,1 @@
+export{t as default}from"./octasulfur.molecule--Co6-smz.js";

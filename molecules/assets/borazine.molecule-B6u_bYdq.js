@@ -1,0 +1,1 @@
+export{t as default}from"./borazine.molecule-DKBLqws4.js";

@@ -1,0 +1,1 @@
+export{t as default}from"./formic-acid.molecule-_O_epuOw.js";

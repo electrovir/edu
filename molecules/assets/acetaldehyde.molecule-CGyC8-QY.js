@@ -1,0 +1,1 @@
+export{t as default}from"./acetaldehyde.molecule-3tRhufPA.js";

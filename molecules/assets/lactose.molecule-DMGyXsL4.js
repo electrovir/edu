@@ -1,0 +1,1 @@
+export{t as default}from"./lactose.molecule-BjILKvCS.js";

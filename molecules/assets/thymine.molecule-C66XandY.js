@@ -1,0 +1,1 @@
+export{t as default}from"./thymine.molecule-D5wnMBzw.js";

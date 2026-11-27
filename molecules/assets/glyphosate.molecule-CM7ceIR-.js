@@ -1,0 +1,1 @@
+export{t as default}from"./glyphosate.molecule-BVCx4pPZ.js";

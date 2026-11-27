@@ -1,0 +1,1 @@
+export{t as default}from"./ethanol.molecule-CIpeggZf.js";

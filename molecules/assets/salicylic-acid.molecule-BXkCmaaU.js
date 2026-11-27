@@ -1,0 +1,1 @@
+export{t as default}from"./salicylic-acid.molecule-BJudkPZP.js";
