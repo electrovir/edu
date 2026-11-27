@@ -1,0 +1,22 @@
+{
+    "name": "@evir/edu-hub",
+    "private": true,
+    "license": "(MIT OR CC0-1.0)",
+    "type": "module",
+    "scripts": {
+        "build": "hub-vir src/hub.config.ts --outDir ../../dist-pages && node -e \"fs.copyFileSync('src/404.html', '../../dist-pages/404.html')\"",
+        "compile": "virmator compile",
+        "start": "tsx src/dev-server.script.ts"
+    },
+    "dependencies": {
+        "@augment-vir/common": "^32.5.0",
+        "hub-vir": "^0.2.2",
+        "vite": "^8.3.4"
+    },
+    "devDependencies": {
+        "tsx": "^4.23.15"
+    },
+    "engines": {
+        "node": ">=22"
+    }
+}

@@ -14,20 +14,34 @@
         "name": "electrovir",
         "url": "https://github.com/electrovir"
     },
+    "sideEffects": false,
     "type": "module",
+    "workspaces": [
+        "packages/*"
+    ],
     "scripts": {
-        "build": "hub-vir src/hub.config.ts --outDir dist-pages",
+        "build": "npm run init && node -e \"fs.rmSync('dist-pages', {recursive: true, force: true})\" && npm run build --workspace @evir/edu-hub && runstorm --names cosmos,molecules \"npm run build --workspace @cosmos/frontend\" \"npm run build --workspace @molecules/frontend\"",
+        "build:cosmos-data": "npm run build --workspace @cosmos/scripts",
+        "build:molecule-thumbnails": "npm run build:thumbnails --workspace @molecules/scripts",
         "compile": "virmator compile",
         "format": "virmator format",
+        "init": "npm run init --workspace @molecules/scripts",
         "lint": "virmator lint fix",
-        "start": "hub-vir src/hub.config.ts --dev",
-        "test:all": "npm run compile && runstorm --names spelling,format,lint,build \"npm run test:spelling\" \"npm run test:format\" \"npm run test:lint\" \"npm run build\"",
+        "start": "npm run init && npm start --workspace @evir/edu-hub",
+        "start:cosmos": "npm start --workspace @cosmos/frontend",
+        "start:molecules": "npm run init && npm start --workspace @molecules/frontend",
+        "test": "npm run compile && mono-vir --exclude @evir/edu-hub for-each-async npm run test",
+        "test:all": "npm run test:coverage && runstorm --names spelling,format,deps,lint,build \"npm run test:spelling\" \"npm run test:format\" \"npm run test:deps\" \"npm run test:lint\" \"npm run build\"",
+        "test:coverage": "npm run compile && mono-vir --exclude @evir/edu-hub for-each-async npm run test:coverage",
+        "test:deps": "virmator deps check",
         "test:format": "virmator format check",
         "test:lint": "virmator lint",
-        "test:spelling": "virmator spellcheck"
+        "test:spelling": "virmator spellcheck",
+        "test:update": "npm run compile && mono-vir --exclude @evir/edu-hub for-each-async npm run test:update"
     },
     "dependencies": {
-        "hub-vir": "^0.2.2"
+        "@electrovir/color": "^2.0.0",
+        "vira": "^33.3.0"
     },
     "devDependencies": {
         "@eslint/js": "10.0.1",
@@ -35,6 +49,8 @@
         "@stylistic/eslint-plugin-ts": "^4.4.1",
         "@typescript-eslint/eslint-plugin": "^8.71.2",
         "cspell": "^10.4.0",
+        "dependency-cruiser": "^18.5.0",
+        "esbuild": "^0.28.2",
         "eslint": "^10.12.0",
         "eslint-config-prettier": "^10.1.8",
         "eslint-plugin-jsdoc": "^65.3.4",
@@ -42,6 +58,7 @@
         "eslint-plugin-prettier": "^5.5.7",
         "eslint-plugin-sonarjs": "^4.2.2",
         "eslint-plugin-unicorn": "^78.0.0",
+        "mono-vir": "^2.5.1",
         "npm-check-updates": "^23.1.1",
         "prettier": "3.3.3",
         "prettier-plugin-interpolated-html-tags": "^2.0.2",
@@ -51,6 +68,7 @@
         "prettier-plugin-packagejson": "^3.0.2",
         "prettier-plugin-sort-json": "^4.2.0",
         "prettier-plugin-toml": "^3.0.2",
+        "runstorm": "^1.1.0",
         "typescript": "^6.0.3",
         "typescript-eslint": "^8.71.2",
         "virmator": "^14.38.0"

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <!--
+            GitHub Pages serves only the site root's 404.html for unknown paths, so deep links into
+            an app (like /edu/cosmos/planet/earth) land here. This swaps in that app's own page,
+            which routes from the current URL.
+        -->
+        <script>
+            const appName = [
+                'cosmos',
+                'molecules',
+            ].find((name) => {
+                return globalThis.location.pathname.startsWith(`/edu/${name}/`);
+            });
+
+            if (appName) {
+                fetch(`/edu/${appName}/index.html`)
+                    .then((response) => response.text())
+                    .then((html) => {
+                        document.open();
+                        document.write(html);
+                        document.close();
+                    });
+            } else {
+                globalThis.location.replace('/edu/');
+            }
+        </script>
+    </head>
+</html>
